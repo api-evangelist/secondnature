@@ -1,8 +1,26 @@
 aid: secondnature
+accessModel:
+  pricing: unknown
+  onboarding: unknown
+  trial: false
+  try_now: false
+  public: false
+  label: Unknown
+  confidence: low
+  source: []
+  generated: '2026-07-22'
+  method: derived
+image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/icons/secondnature.png
 name: Secondnature
-description: Secondnature is a company surfaced as a portfolio company of kindred-ventures and added to
-  the API Evangelist network as a stub for enrichment. This profile is a lead awaiting the enrichment
-  pipeline.
+description: >-
+  Second Nature Computing is an applied AI laboratory building Poppy, a proactive
+  personal intelligence app for iOS. Poppy aggregates a user's calendar, email,
+  messages, maps, music, fitness, HomeKit and 20-plus other apps and devices into a
+  single unified surface that "knows what matters and surfaces it at the right moment,"
+  aiming to reduce screen time. The company was surfaced as a portfolio company of
+  Kindred Ventures. As of this enrichment pass Second Nature ships a consumer mobile
+  product only and publishes no public API, developer portal, SDKs, or machine-readable
+  discovery surface; this profile captures its identity and domain-security posture.
 url: https://raw.githubusercontent.com/api-evangelist/secondnature/refs/heads/main/apis.yml
 x-type: company
 x-source: vc-portfolio
@@ -12,9 +30,15 @@ x-tier: stub
 x-tier-reason: portfolio-lead
 specificationVersion: '0.20'
 created: '2026-07-17'
-modified: '2026-07-17'
+modified: '2026-07-21'
 tags:
 - Company
+- Artificial Intelligence
+- Consumer
+- Mobile
+- Productivity
+- Personal Assistant
+- iOS
 apis: []
 maintainers:
 - FN: Kin Lane
@@ -24,3 +48,18 @@ maintainers:
 common:
 - type: Website
   url: https://joinsecondnature.com/
+- type: Product
+  url: https://getpoppy.app/
+- type: SignUp
+  url: https://downloadpoppy.com
+- type: PrivacyPolicy
+  url: https://getpoppy.app/privacy-policy
+- type: TermsOfService
+  url: https://getpoppy.app/tos
+- type: DomainSecurity
+  url: security/secondnature-domain-security.yml
+x-enrichment:
+  date: '2026-07-21'
+  status: minimal
+  artifacts_added: 1
+  pass: local-v1
